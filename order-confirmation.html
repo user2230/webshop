@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bestelling Voltooid - Mijn Webshop</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .confirmation-page {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 60vh;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .confirmation-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(15, 118, 110, 0.3);
+        }
+
+        .confirmation-page h1 {
+            font-size: 2.5rem;
+            color: var(--ink);
+            margin-bottom: 10px;
+        }
+
+        .confirmation-page p {
+            font-size: 1.2rem;
+            color: var(--muted);
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .order-number {
+            margin-top: -14px;
+            margin-bottom: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: 0.03em;
+        }
+
+        .confirmation-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .confirmation-btn {
+            padding: 14px 32px;
+            border-radius: 999px;
+            border: none;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .confirmation-btn.primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .confirmation-btn.primary:hover {
+            background: var(--primary-2);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(15, 118, 110, 0.3);
+        }
+
+        .confirmation-btn.secondary {
+            background: var(--bg-soft);
+            color: var(--ink);
+            border: 2px solid var(--line);
+        }
+
+        .confirmation-btn.secondary:hover {
+            background: var(--bg);
+            border-color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-shell">
+        <header>
+            <h1>Mijn Webshop</h1>
+            <nav>
+                <a href="index.html">Shop</a>
+                <a href="contact.html">Contact</a>
+                <a href="admin.html">Admin</a>
+            </nav>
+        </header>
+
+        <section class="confirmation-page">
+            <div class="confirmation-icon">✓</div>
+            <h1>Dankjewel voor je bestelling!</h1>
+            <p>Je bestelling is succesvol voltooid. We verificeren je bestelling en je ontvangt binnenkort een
+                bevestigingsmail.</p>
+            <p class="order-number">Bestelnummer: <span id="order-number">...</span></p>
+
+            <div class="confirmation-actions">
+                <a href="index.html" class="confirmation-btn primary">Terug naar Shop</a>
+                <a href="contact.html" class="confirmation-btn secondary">Contact opnemen</a>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-shell">
+        <header>
+            <h1>Admin Panel</h1>
+            <nav>
+                <a href="index.html">Shop</a>
+                <a href="winkelwagen_ext.html">Afrekenen</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+
+        <section class="admin-toolbar">
+            <div class="admin-actions">
+                <button onclick="resetProducts()">Reset naar Fabrieksinstellingen</button>
+                <a href="add-product.html" class="btn-link">Nieuw Product Toevoegen</a>
+            </div>
+            <p id="admin-product-count" class="product-count"></p>
+        </section>
+
+        <h2>Producten</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Afbeelding</th>
+                    <th>Naam</th>
+                    <th>Prijs</th>
+                    <th>Acties</th>
+                </tr>
+            </thead>
+            <tbody id="admin-table"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
