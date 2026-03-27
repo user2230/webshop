@@ -1,6 +1,7 @@
 [
     {
         "id": 1,
+<<<<<<< HEAD
         "name": "14k Dubbele Diamantring",
         "price": 289.95,
         "image": "img/14-karaat-geelgouden-dubbele-ring-20-diamanten-0,10ct.avif",
@@ -82,5 +83,81 @@
         "price": 279.00,
         "image": "img/9K-bicolor-trouwring-geel_wit-Iris-Dames-H13.avif",
         "description": "Elegante 9 karaat bicolor damesring in geel en witgoud met zachte, klassieke lijnen."
+=======
+        "name": "Mystery Box",
+        "price": 49.99,
+        "image": "img/mystery_box.webp",
+        "description": "Wat zou erin zitten?"
+    },
+    {
+        "id": 2,
+        "name": "Bit Academy Trui",
+        "price": 23.50,
+        "image": "img/Bit_Academy_Trui.webp",
+        "description": "Warme hoodie voor coders."
+    },
+    {
+        "id": 3,
+        "name": "Gaming Muis",
+        "price": 69.99,
+        "image": "img/Gaming_mouse.webp",
+        "description": "Super snelle kliks."
+    },
+    {
+        "id": 4,
+        "name": "RGB Toetsenbord",
+        "price": 89.99,
+        "image": "img/rgb_keyboard.webp",
+        "description": "Mechanisch toetsenbord met kleurrijke verlichting."
+    },
+    {
+        "id": 5,
+        "name": "Luxe Horloge",
+        "price": 249.99,
+        "image": "img/luxe_watch.webp",
+        "description": "Elegant horloge voor een premium look."
+    },
+    {
+        "id": 6,
+        "name": "Wireless Headset",
+        "price": 79.99,
+        "image": "img/wireless_headset.webp",
+        "description": "Draadloze headset met helder geluid en comfortabele pasvorm."
+    },
+    {
+        "id": 7,
+        "name": "Gouden Oorbel",
+        "price": 399.99,
+        "image": "img/gouden_oorbel.webp",
+        "description": "Elegante gouden oorbel voor een klassieke uitstraling."
+    },
+    {
+        "id": 8,
+        "name": "Zilveren Ring",
+        "price": 199.99,
+        "image": "img/zilveren_ring.webp",
+        "description": "Stijlvolle zilveren ring met minimalistisch design."
+    },
+    {
+        "id": 9,
+        "name": "Ketting",
+        "price": 54.99,
+        "image": "img/ketting.webp",
+        "description": "Delicate ketting perfect voor elke gelegenheid."
+    },
+    {
+        "id": 10,
+        "name": "Premium Trui",
+        "price": 75.99,
+        "image": "img/trui.webp",
+        "description": "Comfortabele en warme trui voor dagelijks dragen."
+    },
+    {
+        "id": 11,
+        "name": "Premium Wagyu A5, 500 gram",
+        "price": 120.99,
+        "image": "img/wagyu-steak.webp",
+        "description": "Heerlijk steak, top kwalitijd"
+>>>>>>> 85faec1eba25387deba5e61ed250379b45a05e78
     }
 ]

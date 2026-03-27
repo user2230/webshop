@@ -3,8 +3,13 @@ let products = JSON.parse(localStorage.getItem('shop_products')) || [];
 let cart = JSON.parse(localStorage.getItem('shop_cart')) || [];
 let orders = JSON.parse(localStorage.getItem('shop_orders')) || [];
 
+<<<<<<< HEAD
 // Clear old data if it exists (invalid/missing product IDs)
 if (products.length > 0 && products.some(p => !Number.isInteger(p.id) || p.id < 1)) {
+=======
+// Clear old data if it exists (fixes duplicate items from old product IDs)
+if (products.length > 0 && products.some(p => !p.id || p.id > 11)) {
+>>>>>>> 85faec1eba25387deba5e61ed250379b45a05e78
     localStorage.removeItem('shop_products');
     localStorage.removeItem('shop_cart');
     localStorage.removeItem('shop_orders');
@@ -22,8 +27,13 @@ fetch('products.json')
         } else {
             const storedById = new Map(products.map(product => [product.id, product]));
             const syncedDefaults = defaultProducts.map(defaultProduct => ({
+<<<<<<< HEAD
                 ...storedById.get(defaultProduct.id),
                 ...defaultProduct
+=======
+                ...defaultProduct,
+                ...storedById.get(defaultProduct.id)
+>>>>>>> 85faec1eba25387deba5e61ed250379b45a05e78
             }));
             const customProducts = products.filter(product =>
                 !defaultProducts.some(defaultProduct => defaultProduct.id === product.id)
@@ -596,6 +606,7 @@ function initOrderConfirmationPage() {
     orderNumberField.textContent = lastOrderNumber || 'Onbekend';
 }
 
+<<<<<<< HEAD
 function initFloatingHeader() {
     const primaryHeader = document.querySelector('.page-shell > header');
     if (!primaryHeader || document.querySelector('.floating-header')) return;
@@ -618,6 +629,10 @@ function initFloatingHeader() {
 // Initial Run
 window.onload = () => {
     initFloatingHeader();
+=======
+// Initial Run
+window.onload = () => {
+>>>>>>> 85faec1eba25387deba5e61ed250379b45a05e78
     if (document.getElementById('product-grid')) renderShop();
     if (document.getElementById('admin-table')) renderAdmin();
     if (document.getElementById('cart-content')) renderCart();
