@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-shell">
+        <header>
+            <h1>Mijn Webshop</h1>
+            <nav>
+                <a href="index.html">Shop</a>
+                <a href="winkelwagen_ext.html">Winkelmandje</a>
+                <a href="contact.html">Contact</a>
+                <a href="admin.html">Admin</a>
+            </nav>
+        </header>
+
+        <section class="discount-marquee" aria-label="Korting informatie">
+            <div class="discount-marquee-track">
+                <span>Koop 2 items en krijg 5% korting</span>
+                <span>Koop 3 items en krijg 10% korting</span>
+                <span>Koop 5+ items en krijg 15% korting</span>
+                <span>Koop 2 items en krijg 5% korting</span>
+                <span>Koop 3 items en krijg 10% korting</span>
+                <span>Koop 5+ items en krijg 15% korting</span>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div>
+                <p class="cta-kicker">Snelle en veilige checkout</p>
+                <h2>Rond je bestelling professioneel af in een paar stappen.</h2>
+                <p>Controleer je items, pas aantallen aan en voltooi je bestelling direct op de afrekenpagina.</p>
+            </div>
+            <div class="cta-actions">
+                <a class="cta-btn primary" href="winkelwagen_ext.html">Bekijk winkelmand</a>
+                <a class="cta-btn ghost" href="contact.html">Contact support</a>
+            </div>
+        </section>
+
+        <main>
+            <section class="catalog-section">
+                <div class="catalog-head">
+                    <h2>Producten</h2>
+                    <p id="product-count" class="product-count"></p>
+                </div>
+                <p id="collection-note" class="collection-note"></p>
+                <section id="product-grid" class="grid"></section>
+            </section>
+
+            <aside id="cart">
+                <h2>Winkelmandje</h2>
+                <div id="cart-content"></div>
+                <div class="cart-actions">
+                    <button onclick="checkout()">Naar winkelmandje</button>
+                    <button class="secondary-btn" onclick="quickCheckout()">Afrekenen</button>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Bewerken - Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-shell">
+        <header>
+            <h1>Edit product</h1>
+            <nav>
+                <a href="index.html">Shop</a>
+                <a href="admin.html">Admin</a>
+                <a href="winkelwagen_ext.html">Winkelmandje</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <p class="hero-kicker">Admin</p>
+            <h2>Bewerk een product</h2>
+            <p>Pas naam, prijs, afbeelding en beschrijving aan. Wijzigingen worden direct opgeslagen.</p>
+        </section>
+
+        <section class="contact-card add-product-card">
+            <form id="edit-product-form" class="contact-form">
+                <label for="edit-product-name">Naam</label>
+                <input id="edit-product-name" name="name" type="text" required>
+
+                <label for="edit-product-price">Prijs</label>
+                <input id="edit-product-price" name="price" type="number" min="0.01" step="0.01" required>
+
+                <label for="edit-product-image">Afbeelding URL of pad</label>
+                <div class="image-input-row">
+                    <input id="edit-product-image" name="image" type="text" required>
+                    <button id="preview-image-btn" type="button">Preview</button>
+                </div>
+
+                <img id="edit-image-preview" class="admin-thumb" src="img/mystery_box.webp" alt="Preview afbeelding">
+
+                <label for="edit-product-description">Beschrijving</label>
+                <textarea id="edit-product-description" name="description" rows="5" required></textarea>
+
+                <div class="admin-actions">
+                    <button type="submit">Opslaan</button>
+                    <a href="admin.html" class="btn-link">Terug naar admin</a>
+                </div>
+
+                <p id="edit-product-status" class="collection-note"></p>
+            </form>
+
+            <div class="contact-info">
+                <h3>Tip</h3>
+                <p>Klik op Preview om direct te zien of het afbeelding-pad klopt.</p>
+                <p><strong>Voorbeeld:</strong> img/nieuw-product.webp</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

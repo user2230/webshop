@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "name": "14k Dubbele Diamantring",
+        "price": 289.95,
+        "image": "img/14-karaat-geelgouden-dubbele-ring-20-diamanten-0,10ct.avif",
+        "description": "Elegant duo-design met 20 subtiele diamanten voor een moderne luxe look."
+    },
+    {
+        "id": 2,
+        "name": "Geelgouden Damesring 0,15ct",
+        "price": 419.00,
+        "image": "img/14-karaat-geelgouden-ring-met-diamant-0,15ct-voor-dames.avif",
+        "description": "Verfijnde 14 karaat ring met fonkelende diamant, perfect voor elke dag."
+    },
+    {
+        "id": 3,
+        "name": "Minimal Ring 0,01ct",
+        "price": 179.50,
+        "image": "img/14-karaat-geelgouden-ring-met-diamant-0.01ct-voor-dames.avif",
+        "description": "Tijdloos minimalistisch model met een fijne diamantaccent."
+    },
+    {
+        "id": 4,
+        "name": "Zirkonia Glow Ring",
+        "price": 159.00,
+        "image": "img/14-Karaat-geelgouden-ring-met-zirkonia.avif",
+        "description": "Sprankelende ring met zirkonia die elke outfit een chique touch geeft."
+    },
+    {
+        "id": 5,
+        "name": "Solitair Diamond 0,30ct",
+        "price": 799.00,
+        "image": "img/14-karaat-geelgouden-solitair-ring-met-diamant-(0,30ct.).avif",
+        "description": "Klassieke solitair ring met opvallende 0,30ct diamant voor speciale momenten."
+    },
+    {
+        "id": 6,
+        "name": "Trouwring Tulp H248",
+        "price": 369.00,
+        "image": "img/14-karaat-geelgouden-trouwring-Tulp-H248.avif",
+        "description": "Warm geelgoud in een romantisch tulpdesign, ideaal als trouwring."
+    },
+    {
+        "id": 7,
+        "name": "Zegelring met Zirkonia",
+        "price": 329.95,
+        "image": "img/14-karaat-geelgouden-zegelring-met-zirkonia.avif",
+        "description": "Stoere en stijlvolle zegelring met glanzende zirkonia steen."
+    },
+    {
+        "id": 8,
+        "name": "Ronde Zegelring 14k",
+        "price": 299.00,
+        "image": "img/14-Karaat-geelgouden-zegelring-rond.avif",
+        "description": "Klassiek rond model in 14 karaat goud met een krachtige uitstraling."
+    },
+    {
+        "id": 9,
+        "name": "Peridot Diamant Ring 0,19ct",
+        "price": 519.00,
+        "image": "img/14-Karaat-gouden-ring-met-peridot-en-diamant-0,19ct.avif",
+        "description": "Unieke combinatie van frisse peridot en fonkelende diamantdetails."
+    },
+    {
+        "id": 10,
+        "name": "Verlovingsring Julia H242",
+        "price": 649.00,
+        "image": "img/14-karaat-witgouden-verlovingsring-Julia-H242.avif",
+        "description": "Witgouden verlovingsring met verfijnde afwerking en romantische uitstraling."
+    },
+    {
+        "id": 11,
+        "name": "Trouwring H252 9 Karaat",
+        "price": 239.00,
+        "image": "img/9-karaat-trouwring-H252.avif",
+        "description": "Strakke 9 karaat trouwring met comfortabel draaggevoel en tijdloos karakter."
+    },
+    {
+        "id": 12,
+        "name": "9K Bicolor Trouwring Iris H13",
+        "price": 279.00,
+        "image": "img/9K-bicolor-trouwring-geel_wit-Iris-Dames-H13.avif",
+        "description": "Elegante 9 karaat bicolor damesring in geel en witgoud met zachte, klassieke lijnen."
+    }
+]
